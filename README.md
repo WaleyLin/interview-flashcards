@@ -1,4 +1,4 @@
-# ⚡ PrepCards — CS Interview Flashcards
+# PrepCards — CS Interview Flashcards
 
 A spaced repetition flashcard app built with **Svelte** to help CS students and developers ace their technical interviews. No account needed, no backend — everything runs in the browser and progress is saved to localStorage.
 
